@@ -1,0 +1,40 @@
+body{
+    margin-top: 30px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+
+
+.card{
+    padding: 20px;
+    margin:0 auto;
+    width: 500px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    background-color: #87b38d;
+    color: #2b2839;
+    border-bottom: 5px solid #f8c828;
+    border-radius: 20px;
+}
+
+.text{
+    display: inline-block;
+    margin-top: 25px;
+    border-radius: 20px;
+    padding: 5px 10px;
+}
+
+.text:hover{
+    background-color: #f4fdd9;
+}
+
+.avatar{
+    max-width:50%;
+    height:auto;
+    border-radius: 10%;
+}
+
+.border{
+    border: blue dotted 3px;
+}
